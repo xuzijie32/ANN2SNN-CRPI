@@ -47,12 +47,12 @@ Note that some environments are noisy and require multiple runs to obtain more r
 To cite our paper and/or this repository in publications:
 
 ```bibtex
-@inproceedings{
-xu2026error,
-title={Error Amplification Limits {ANN}-to-{SNN} Conversion in Continuous Control},
-author={Zijie Xu and Zihan Huang and Yiting Dong and Kang Chen and Wenxuan Liu and Zhaofei Yu},
-booktitle={Forty-third International Conference on Machine Learning},
-year={2026},
-url={https://openreview.net/forum?id=goVeG3ui1Y}
+@inproceedings{xu2026error,
+  title={Error Amplification Limits ANN-to-SNN Conversion in Continuous Control},
+  author={Xu, Zijie and Huang, Zihan and Dong, Yiting and Chen, Kang and Liu, Wenxuan and Yu, Zhaofei},
+  booktitle={International Conference on Machine Learning},
+  pages={141087--141105},
+  year={2026},
+  organization={PMLR}
 }
 ```
